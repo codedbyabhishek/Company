@@ -209,6 +209,18 @@ main {
   font-size: clamp(1.8rem, 3vw, 2.4rem);
 }
 
+.section-highlight {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--card);
+}
+
+.section-highlight h3 {
+  margin-top: 0;
+}
+
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.3em;

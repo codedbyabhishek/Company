@@ -6,6 +6,7 @@ import IndustriesPage from "./pages/IndustriesPage";
 import InsightsPage from "./pages/InsightsPage";
 import CareersPage from "./pages/CareersPage";
 import ContactPage from "./pages/ContactPage";
+import ProductsPage from "./pages/ProductsPage";
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
         <Route path="/industries" element={<IndustriesPage />} />
         <Route path="/insights" element={<InsightsPage />} />
         <Route path="/careers" element={<CareersPage />} />
+        <Route path="/products" element={<ProductsPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="*" element={<HomePage />} />
       </Routes>
