@@ -15,9 +15,14 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </NavLink>
             <NavLink to="/services">Services</NavLink>
             <NavLink to="/industries">Industries</NavLink>
+            <NavLink to="/products">Products</NavLink>
+            <NavLink to="/research">Research</NavLink>
             <NavLink to="/insights">Insights</NavLink>
             <NavLink to="/careers">Careers</NavLink>
-            <NavLink to="/products">Products</NavLink>
+            <NavLink to="/newsroom">Newsroom</NavLink>
+            <NavLink to="/investors">Investors</NavLink>
+            <NavLink to="/who-we-are">Who We Are</NavLink>
+            <NavLink to="/legal">Legal</NavLink>
             <NavLink to="/contact" className="btn btn--ghost">
               Contact
             </NavLink>

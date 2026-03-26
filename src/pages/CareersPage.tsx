@@ -1,11 +1,11 @@
-import { careerRegions } from "../content";
+import { careerRegions, careersHub } from "../content";
 
 export default function CareersPage() {
   return (
     <section className="panel careers">
       <div className="section-heading">
         <p className="eyebrow">Careers</p>
-        <h2>Join the minds building responsible transformation.</h2>
+        <h2>Global careers, regional programs, and localized opportunities.</h2>
       </div>
       <div className="careers__grid">
         <div>
@@ -32,6 +32,17 @@ export default function CareersPage() {
         <div className="chip-grid">
           {careerRegions.map((region) => (
             <span key={region}>{region}</span>
+          ))}
+        </div>
+      </div>
+      <div className="careers__hub">
+        <h3>Explore programs</h3>
+        <div className="grid three">
+          {careersHub.map((item) => (
+            <article key={item.title}>
+              <h4>{item.title}</h4>
+              <p>{item.summary}</p>
+            </article>
           ))}
         </div>
       </div>

@@ -103,6 +103,16 @@ main {
   flex: 1;
 }
 
+.detail-list {
+  margin: 1rem 0 0;
+  padding-left: 1.5rem;
+  color: var(--muted);
+}
+
+.detail-list li {
+  margin-bottom: 0.35rem;
+}
+
 .hero__content {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));

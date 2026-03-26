@@ -1,4 +1,5 @@
 import { FormEvent, useState } from "react";
+import { contactChannels } from "../content";
 
 export default function ContactPage() {
   const [formStatus, setFormStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -79,6 +80,17 @@ export default function ContactPage() {
           {formStatus === "sent" && <p className="form-success">Message received. We will reply within one business day.</p>}
           {formStatus === "error" && <p className="form-error">Something went wrong. Please try again or email partners@innovara.global.</p>}
         </form>
+      </div>
+      <div className="section-highlight">
+        <h3>Other contact paths</h3>
+        <div className="grid three">
+          {contactChannels.map((channel) => (
+            <article key={channel.title}>
+              <h4>{channel.title}</h4>
+              <p>{channel.summary}</p>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );

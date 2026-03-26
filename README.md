@@ -3,7 +3,7 @@
 A multi-page React/Vite corporate site inspired by enterprise consultancies like TCS and Deloitte. It includes analytics/monitoring hooks, a serverless contact endpoint, and a GitHub Actions workflow that builds and deploys the static `dist/` bundle to GitHub Pages.
 
 ## Features
-- **Enterprise sections** split across pages (home hero, delivery timeline, events/news; dedicated services, industries, insights, careers, products, and contact pages with router navigation)
+- **Enterprise sections** split across pages (home hero, delivery timeline, events/news; hubs and detail pages for services, industries, products, research, insights, careers, newsroom, investors, who-we-are, legal, and contact)
 - **Analytics & monitoring** (Google Analytics via `VITE_GA_ID`, Sentry via `VITE_SENTRY_DSN`) initialized in `src/main.tsx`
 - **Secure contact form** that POSTs to `/api/contact` and fakes SMTP delivery via `api/contact.ts` (configure `CONTACT_SMTP_URL` + optional email overrides)
 - **GitHub Actions** workflow (`.github/workflows/ci.yml`) that builds the app and publishes `dist/` to GitHub Pages
